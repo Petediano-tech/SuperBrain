@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Abstract blue and white background",
+      "imageUrl": "https://images.unsplash.com/photo-1620121692029-d088224ddc74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzYwOTYzMTc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract background"
+    },
+    {
+      "id": "lesson-react",
+      "description": "React logo on a component background",
+      "imageUrl": "https://images.unsplash.com/photo-1569396116180-7fe09fa16dd8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb2RlJTIwdGVjaG5vbG9neXxlbnwwfHx8fDE3NjA5Njc3ODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "code technology"
+    },
+    {
+      "id": "lesson-css",
+      "description": "Colorful cascading style sheets concept art",
+      "imageUrl": "https://images.unsplash.com/photo-1753785945265-58c43b0c86c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkZXNpZ24lMjBwYXR0ZXJufGVufDB8fHx8MTc2MDk1OTY0M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "design pattern"
+    },
+    {
+      "id": "lesson-js",
+      "description": "JavaScript code on a dark screen",
+      "imageUrl": "https://images.unsplash.com/photo-1685558589023-3297b012d8bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8amF2YXNjcmlwdCUyMGNvZGV8ZW58MHx8fHwxNzYwOTUwMTc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "javascript code"
+    },
+    {
+      "id": "lesson-python",
+      "description": "Python snake logo over code",
+      "imageUrl": "https://images.unsplash.com/photo-1649180556628-9ba704115795?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxweXRob24lMjBwcm9ncmFtbWluZ3xlbnwwfHx8fDE3NjA5Njc3OTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "python programming"
+    },
+    {
+      "id": "resource-blog",
+      "description": "Person typing on a laptop",
+      "imageUrl": "https://images.unsplash.com/flagged/1/apple-gear-looking-pretty.jpg?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3cml0aW5nJTIwbGFwdG9wfGVufDB8fHx8MTc2MDg5NTIxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "writing laptop"
+    },
+    {
+      "id": "resource-video",
+      "description": "Video play button icon",
+      "imageUrl": "https://images.unsplash.com/photo-1599581955898-725c392856c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx2aWRlbyUyMHBsYXl8ZW58MHx8fHwxNzYwODg1MjA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "video play"
+    },
+    {
+      "id": "resource-tool",
+      "description": "Set of digital tools",
+      "imageUrl": "https://images.unsplash.com/photo-1621360841013-c7683c659ec6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkaWdpdGFsJTIwdG9vbHN8ZW58MHx8fHwxNzYwOTY3Nzg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "digital tools"
+    },
+    {
+      "id": "user-avatar",
+      "description": "Avatar of a user",
+      "imageUrl": "https://images.unsplash.com/photo-1590086782792-42dd2350140d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjA5MjcyMzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    }
+  ]
 }
