@@ -1,7 +1,7 @@
 'use client';
 
 import * as React from 'react';
-import { useFormState } from 'react-dom';
+import { useFormState, useFormStatus } from 'react-dom';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
@@ -42,7 +42,7 @@ const initialState: FormState = {
 };
 
 function SubmitButton() {
-  const { pending } = (React as any).useFormStatus();
+  const { pending } = useFormStatus();
 
   return (
     <Button type="submit" disabled={pending} className="w-full md:w-auto">
